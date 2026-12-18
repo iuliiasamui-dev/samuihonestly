@@ -1,6 +1,6 @@
 # samuihonestly.com
 
-A six-page static site for **Koh Samui, Honestly** — a location guide written by a European who has lived on Koh Samui for three years, published as the web home of the TikTok account [@ai.yu0278](https://www.tiktok.com/@ai.yu0278) (8K followers, 100K shares and saves).
+A six-page static site for **Koh Samui, Honestly** — a location guide written by a European who has lived on Koh Samui for three years, published as the web home of the TikTok account [@ai.yu0278](https://www.tiktok.com/@ai.yu0278) (9K+ followers, 100K shares and saves).
 
 **Live:** https://samuihonestly.com
 
@@ -8,7 +8,7 @@ A six-page static site for **Koh Samui, Honestly** — a location guide written 
 
 ## What this is
 
-The account's audience is Western European trip-planners — 21% of TikTok traffic arrives via search, which is unusually high and signals people actively planning rather than passively scrolling. The site exists to serve that intent off-platform: it hands over a free guide, answers the questions those people are actually typing, and builds an audience on a channel that can't be taken away by an algorithm change.
+The account's audience is Western European trip-planners — 22% of TikTok traffic arrives via search, which is unusually high and signals people actively planning rather than passively scrolling. The site exists to serve that intent off-platform: it hands over a free guide, answers the questions those people are actually typing, and builds an audience on a channel that can't be taken away by an algorithm change.
 
 ## Architecture
 
